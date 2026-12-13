@@ -7,11 +7,11 @@ This repo contains some of my work and projects as a student at NTNU.
 - IT1901 - Informatikk prosjektarbeid I
 - IT2805 - Webteknologi
 - IT2810 - Webutvikling
-- TDT4100 - Objektorientert Programmering
-- TDT4109 - Informasjonsteknologi Grunnkurs
+- TDT4100 - Objektorientert programmering
+- TDT4109 - Informasjonsteknologi, grunnkurs
 - TDT4120 - Algoritmer og datastrukturer
 - TDT4140 - Programvareutvikling
-- TDT4145 - Datamodellering og Databasesystemer
+- TDT4145 - Datamodellering og databasesystemer
 - TDT4160 - Datamaskiner og digitalteknikk
 - TKT4140 - Numeriske beregninger
 - TKT4201 - Konstruksjonsdynamikk
